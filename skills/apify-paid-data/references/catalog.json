@@ -1,0 +1,778 @@
+[
+  {
+    "actor": "zumper-rental-scraper",
+    "id": "HVbtGBmusHPp5oUma",
+    "name": "Zumper Rental Scraper: Rent Drop Monitor & Apartment Feed",
+    "store": "https://apify.com/benthepythondev/zumper-rental-scraper",
+    "build": "https://api.apify.com/v2/actors/HVbtGBmusHPp5oUma/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/HVbtGBmusHPp5oUma/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tripadvisor-reviews-scraper",
+    "id": "pihCE8jwWu3E4v3zk",
+    "name": "Tripadvisor Reviews Scraper - Hotels & Restaurants, No Login",
+    "store": "https://apify.com/benthepythondev/tripadvisor-reviews-scraper",
+    "build": "https://api.apify.com/v2/actors/pihCE8jwWu3E4v3zk/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/pihCE8jwWu3E4v3zk/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "craigslist-real-estate-scraper",
+    "id": "Z5xc8Ctkm9ikROefR",
+    "name": "Craigslist Real Estate Scraper - FSBO Listings & Rentals",
+    "store": "https://apify.com/benthepythondev/craigslist-real-estate-scraper",
+    "build": "https://api.apify.com/v2/actors/Z5xc8Ctkm9ikROefR/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/Z5xc8Ctkm9ikROefR/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "bestbuy-scraper",
+    "id": "pbUZ4z2ORsyKhZshL",
+    "name": "Best Buy Scraper + Price Change Monitor: Deals & Open-Box",
+    "store": "https://apify.com/benthepythondev/bestbuy-scraper",
+    "build": "https://api.apify.com/v2/actors/pbUZ4z2ORsyKhZshL/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/pbUZ4z2ORsyKhZshL/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "facebook-profile-scraper",
+    "id": "19ZzY3r1jOD4w2Wa0",
+    "name": "Facebook Profile Scraper - Public Profiles & Pages, No Login",
+    "store": "https://apify.com/benthepythondev/facebook-profile-scraper",
+    "build": "https://api.apify.com/v2/actors/19ZzY3r1jOD4w2Wa0/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/19ZzY3r1jOD4w2Wa0/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "snapchat-stories-scraper",
+    "id": "aba9XCXsZIFezeYLL",
+    "name": "Snapchat Stories Scraper - Active Stories and Highlights",
+    "store": "https://apify.com/benthepythondev/snapchat-stories-scraper",
+    "build": "https://api.apify.com/v2/actors/aba9XCXsZIFezeYLL/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/aba9XCXsZIFezeYLL/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tech-stack-detector",
+    "id": "22HhDGHRTTDrXY5HH",
+    "name": "Tech Stack Detector - Wappalyzer & BuiltWith Alternative",
+    "store": "https://apify.com/benthepythondev/tech-stack-detector",
+    "build": "https://api.apify.com/v2/actors/22HhDGHRTTDrXY5HH/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/22HhDGHRTTDrXY5HH/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "bayut-scraper",
+    "id": "US1ATcVO2UEmMp95X",
+    "name": "Bayut Scraper - UAE Real Estate & Agent Leads",
+    "store": "https://apify.com/benthepythondev/bayut-scraper",
+    "build": "https://api.apify.com/v2/actors/US1ATcVO2UEmMp95X/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/US1ATcVO2UEmMp95X/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "threads-user-posts-scraper",
+    "id": "aLo8joHi4nYFptyfN",
+    "name": "Threads User Posts Scraper - Full Post History",
+    "store": "https://apify.com/benthepythondev/threads-user-posts-scraper",
+    "build": "https://api.apify.com/v2/actors/aLo8joHi4nYFptyfN/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/aLo8joHi4nYFptyfN/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "remote-jobs-aggregator",
+    "id": "63S1FAqiY3UDqVEvb",
+    "name": "Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards",
+    "store": "https://apify.com/benthepythondev/remote-jobs-aggregator",
+    "build": "https://api.apify.com/v2/actors/63S1FAqiY3UDqVEvb/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/63S1FAqiY3UDqVEvb/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "casa-it-scraper",
+    "id": "j1Ll7mlyBbCKIqyCR",
+    "name": "Casa.it Scraper - Italy Real Estate",
+    "store": "https://apify.com/benthepythondev/casa-it-scraper",
+    "build": "https://api.apify.com/v2/actors/j1Ll7mlyBbCKIqyCR/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/j1Ll7mlyBbCKIqyCR/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "linkedin-posts-scraper",
+    "id": "R7CoWeChR7a7b846L",
+    "name": "LinkedIn Posts Scraper - No Login, With Comments",
+    "store": "https://apify.com/benthepythondev/linkedin-posts-scraper",
+    "build": "https://api.apify.com/v2/actors/R7CoWeChR7a7b846L/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/R7CoWeChR7a7b846L/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "reddit-scraper",
+    "id": "lqOcm2Bgsg4LGNATd",
+    "name": "Reddit Scraper: Posts & Full Comment Threads, Excel Rows, MCP",
+    "store": "https://apify.com/benthepythondev/reddit-scraper",
+    "build": "https://api.apify.com/v2/actors/lqOcm2Bgsg4LGNATd/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/lqOcm2Bgsg4LGNATd/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "facebook-posts-scraper",
+    "id": "gtS2taK1drsFuQDhT",
+    "name": "Facebook Posts Scraper - Page & Profile Posts, No Login",
+    "store": "https://apify.com/benthepythondev/facebook-posts-scraper",
+    "build": "https://api.apify.com/v2/actors/gtS2taK1drsFuQDhT/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/gtS2taK1drsFuQDhT/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-video-downloader",
+    "id": "6ctnbRD8SPOo39oaN",
+    "name": "Instagram Video Downloader - Reels & Posts, No Login",
+    "store": "https://apify.com/benthepythondev/instagram-video-downloader",
+    "build": "https://api.apify.com/v2/actors/6ctnbRD8SPOo39oaN/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/6ctnbRD8SPOo39oaN/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "arbeitsagentur-jobs-scraper",
+    "id": "hqlEDkbH2kbhV91Pe",
+    "name": "Arbeitsagentur Jobs Scraper: Stellenangebote & Jobb\u00f6rse",
+    "store": "https://apify.com/benthepythondev/arbeitsagentur-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/hqlEDkbH2kbhV91Pe/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/hqlEDkbH2kbhV91Pe/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "yahoo-finance-scraper",
+    "id": "a5VFe88jLw3tn4G2C",
+    "name": "Yahoo Finance Scraper: yfinance Alternative, Financials & News",
+    "store": "https://apify.com/benthepythondev/yahoo-finance-scraper",
+    "build": "https://api.apify.com/v2/actors/a5VFe88jLw3tn4G2C/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/a5VFe88jLw3tn4G2C/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "cars-com-scraper",
+    "id": "tcwgp4Dp3OyE1hzZ0",
+    "name": "Cars.com Scraper - Vehicle Data & Deal Finder",
+    "store": "https://apify.com/benthepythondev/cars-com-scraper",
+    "build": "https://api.apify.com/v2/actors/tcwgp4Dp3OyE1hzZ0/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/tcwgp4Dp3OyE1hzZ0/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tiktok-trending-videos-scraper",
+    "id": "xTi66Hd6ZkCF0wIO2",
+    "name": "TikTok Trending Videos Scraper - Explore by Country, No Login",
+    "store": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper",
+    "build": "https://api.apify.com/v2/actors/xTi66Hd6ZkCF0wIO2/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/xTi66Hd6ZkCF0wIO2/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "wellfound-jobs-scraper",
+    "id": "heL4RmXSn9zaDxfi9",
+    "name": "Wellfound Jobs Scraper - Startup Jobs by City, Salary & Equity",
+    "store": "https://apify.com/benthepythondev/wellfound-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/heL4RmXSn9zaDxfi9/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/heL4RmXSn9zaDxfi9/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "appstore-reviews-scraper",
+    "id": "sRBVxsrtIIfO0Niee",
+    "name": "\u2b50 App Store Reviews Scraper - iOS & macOS Reviews",
+    "store": "https://apify.com/benthepythondev/appstore-reviews-scraper",
+    "build": "https://api.apify.com/v2/actors/sRBVxsrtIIfO0Niee/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/sRBVxsrtIIfO0Niee/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "etsy-scraper",
+    "id": "dNTpXky7cM6yJ9q1D",
+    "name": "Etsy Scraper - Listings, Tags, Prices & Shop Sales, No Login",
+    "store": "https://apify.com/benthepythondev/etsy-scraper",
+    "build": "https://api.apify.com/v2/actors/dNTpXky7cM6yJ9q1D/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/dNTpXky7cM6yJ9q1D/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-reel-transcript-scraper",
+    "id": "qiRSgFARJPgPmjnr0",
+    "name": "Instagram Reel Transcript Scraper - Speech to Text, No Login",
+    "store": "https://apify.com/benthepythondev/instagram-reel-transcript-scraper",
+    "build": "https://api.apify.com/v2/actors/qiRSgFARJPgPmjnr0/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/qiRSgFARJPgPmjnr0/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "yc-jobs-scraper",
+    "id": "Ahv0ZPtwKCAQja4wu",
+    "name": "YC Jobs Scraper - Startup Hiring Data",
+    "store": "https://apify.com/benthepythondev/yc-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/Ahv0ZPtwKCAQja4wu/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/Ahv0ZPtwKCAQja4wu/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "apec-jobs-scraper",
+    "id": "vWrE67Wzi21uFTNXB",
+    "name": "APEC Jobs Scraper - French Executive Jobs",
+    "store": "https://apify.com/benthepythondev/apec-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/vWrE67Wzi21uFTNXB/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/vWrE67Wzi21uFTNXB/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tiktok-scraper",
+    "id": "EHg9KECVFfv4dFter",
+    "name": "TikTok Scraper - Profiles, Videos, Comments, No Login",
+    "store": "https://apify.com/benthepythondev/tiktok-scraper",
+    "build": "https://api.apify.com/v2/actors/EHg9KECVFfv4dFter/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/EHg9KECVFfv4dFter/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "douyin-video-scraper",
+    "id": "yyKadnEW3WsjHsDbm",
+    "name": "Douyin Video Scraper & Downloader \u6296\u97f3 - No Watermark, No Login",
+    "store": "https://apify.com/benthepythondev/douyin-video-scraper",
+    "build": "https://api.apify.com/v2/actors/yyKadnEW3WsjHsDbm/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/yyKadnEW3WsjHsDbm/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "amazon-bestsellers-scraper",
+    "id": "ctlIcVonNrSQZPr7M",
+    "name": "Amazon Bestsellers Scraper: Full Top 100 + ASINs, No Login",
+    "store": "https://apify.com/benthepythondev/amazon-bestsellers-scraper",
+    "build": "https://api.apify.com/v2/actors/ctlIcVonNrSQZPr7M/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/ctlIcVonNrSQZPr7M/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-highlights-scraper",
+    "id": "sVgWYugZkoUsRuSag",
+    "name": "Instagram Highlights Scraper - Stories & Media, No Login",
+    "store": "https://apify.com/benthepythondev/instagram-highlights-scraper",
+    "build": "https://api.apify.com/v2/actors/sVgWYugZkoUsRuSag/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/sVgWYugZkoUsRuSag/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "sec-edgar-filings-intelligence",
+    "id": "rMKFabWghgKeY6fCx",
+    "name": "\ud83c\udfdb\ufe0f SEC EDGAR Filings - 10-K, 10-Q, 8-K & More",
+    "store": "https://apify.com/benthepythondev/sec-edgar-filings-intelligence",
+    "build": "https://api.apify.com/v2/actors/rMKFabWghgKeY6fCx/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/rMKFabWghgKeY6fCx/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "relocate-me-jobs-scraper",
+    "id": "DRJhxcevkFncsmRKz",
+    "name": "Relocate.me Jobs Scraper - Visa Tech Jobs",
+    "store": "https://apify.com/benthepythondev/relocate-me-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/DRJhxcevkFncsmRKz/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/DRJhxcevkFncsmRKz/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "furnished-finder-scraper",
+    "id": "s4sOX3uDBMsACpJny",
+    "name": "Furnished Finder Scraper: Rentals + Rent Change Monitor",
+    "store": "https://apify.com/benthepythondev/furnished-finder-scraper",
+    "build": "https://api.apify.com/v2/actors/s4sOX3uDBMsACpJny/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/s4sOX3uDBMsACpJny/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "favicon-extractor",
+    "id": "dQSdhR2aIdxTOagtu",
+    "name": "Favicon Extractor: Bulk Favicon & Logo from Domain",
+    "store": "https://apify.com/benthepythondev/favicon-extractor",
+    "build": "https://api.apify.com/v2/actors/dQSdhR2aIdxTOagtu/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/dQSdhR2aIdxTOagtu/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tiktok-profile-scraper",
+    "id": "mpb6qdkmPnqWrGohO",
+    "name": "TikTok Profile Scraper - Followers, Likes & Bios",
+    "store": "https://apify.com/benthepythondev/tiktok-profile-scraper",
+    "build": "https://api.apify.com/v2/actors/mpb6qdkmPnqWrGohO/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/mpb6qdkmPnqWrGohO/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "facebook-marketplace-scraper",
+    "id": "ib8U3rXzaZTm2E2MP",
+    "name": "Facebook Marketplace Scraper - Exact Location, No Login",
+    "store": "https://apify.com/benthepythondev/facebook-marketplace-scraper",
+    "build": "https://api.apify.com/v2/actors/ib8U3rXzaZTm2E2MP/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/ib8U3rXzaZTm2E2MP/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "workingnomads-jobs-scraper",
+    "id": "HeWwnLzFHnED9gwmU",
+    "name": "Working Nomads Jobs Scraper - Remote Job Data",
+    "store": "https://apify.com/benthepythondev/workingnomads-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/HeWwnLzFHnED9gwmU/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/HeWwnLzFHnED9gwmU/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "socialblade-scraper",
+    "id": "0eaiKeoKR4Uz2HkW9",
+    "name": "SocialBlade Scraper - Creator Stats and History",
+    "store": "https://apify.com/benthepythondev/socialblade-scraper",
+    "build": "https://api.apify.com/v2/actors/0eaiKeoKR4Uz2HkW9/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/0eaiKeoKR4Uz2HkW9/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "eures-jobs-scraper",
+    "id": "rsKU2LkaVSd7MQy1f",
+    "name": "EURES Jobs Scraper - European Employment Data",
+    "store": "https://apify.com/benthepythondev/eures-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/rsKU2LkaVSd7MQy1f/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/rsKU2LkaVSd7MQy1f/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "stock-sentiment-intelligence",
+    "id": "KzHVThgkTQP46fASS",
+    "name": "Stock Sentiment Intelligence",
+    "store": "https://apify.com/benthepythondev/stock-sentiment-intelligence",
+    "build": "https://api.apify.com/v2/actors/KzHVThgkTQP46fASS/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/KzHVThgkTQP46fASS/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "builtin-jobs-scraper",
+    "id": "t3q7x399FjpXQj0uD",
+    "name": "BuiltIn Jobs Scraper - Tech Hiring Data",
+    "store": "https://apify.com/benthepythondev/builtin-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/t3q7x399FjpXQj0uD/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/t3q7x399FjpXQj0uD/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "crypto-fear-greed-index-scraper",
+    "id": "8Ajvn8u21L0GjXYQB",
+    "name": "Crypto Fear Greed Index Scraper",
+    "store": "https://apify.com/benthepythondev/crypto-fear-greed-index-scraper",
+    "build": "https://api.apify.com/v2/actors/8Ajvn8u21L0GjXYQB/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/8Ajvn8u21L0GjXYQB/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "snapchat-profile-scraper",
+    "id": "MaYxtSdyY9sn3tn8i",
+    "name": "Snapchat Profile Scraper - Creator Analytics",
+    "store": "https://apify.com/benthepythondev/snapchat-profile-scraper",
+    "build": "https://api.apify.com/v2/actors/MaYxtSdyY9sn3tn8i/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/MaYxtSdyY9sn3tn8i/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "expired-domains-scraper",
+    "id": "kteLNty8AEkRIciAk",
+    "name": "Expired Domains Scraper - SEO Domain Data",
+    "store": "https://apify.com/benthepythondev/expired-domains-scraper",
+    "build": "https://api.apify.com/v2/actors/kteLNty8AEkRIciAk/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/kteLNty8AEkRIciAk/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "reddit-archive-scraper",
+    "id": "Hgq5AXavQB5H6mg2Y",
+    "name": "Reddit Archive Scraper \u2014 Historical Posts and Comments by Date",
+    "store": "https://apify.com/benthepythondev/reddit-archive-scraper",
+    "build": "https://api.apify.com/v2/actors/Hgq5AXavQB5H6mg2Y/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/Hgq5AXavQB5H6mg2Y/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "github-repository-intelligence",
+    "id": "VoHq0w6n9VgnANxZF",
+    "name": "GitHub Repository Intelligence - Repos & READMEs",
+    "store": "https://apify.com/benthepythondev/github-repository-intelligence",
+    "build": "https://api.apify.com/v2/actors/VoHq0w6n9VgnANxZF/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/VoHq0w6n9VgnANxZF/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "google-maps-business-scraper",
+    "id": "uU8ybh0dgvI68Q3o2",
+    "name": "Google Maps Scraper - Business Leads by City: Phone & Website",
+    "store": "https://apify.com/benthepythondev/google-maps-business-scraper",
+    "build": "https://api.apify.com/v2/actors/uU8ybh0dgvI68Q3o2/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/uU8ybh0dgvI68Q3o2/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "ebay-scraper",
+    "id": "AvUqTixXJIaZRl9Vu",
+    "name": "eBay Scraper - Listings, Prices & Sellers",
+    "store": "https://apify.com/benthepythondev/ebay-scraper",
+    "build": "https://api.apify.com/v2/actors/AvUqTixXJIaZRl9Vu/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/AvUqTixXJIaZRl9Vu/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "redfin-rental-scraper",
+    "id": "fmfDQKdSl8uCYrrhG",
+    "name": "Redfin Rental Scraper + Rent Change Monitor",
+    "store": "https://apify.com/benthepythondev/redfin-rental-scraper",
+    "build": "https://api.apify.com/v2/actors/fmfDQKdSl8uCYrrhG/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/fmfDQKdSl8uCYrrhG/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "padmapper-rental-scraper",
+    "id": "a6LdWk0bqph94Ttq5",
+    "name": "PadMapper Rental Scraper + Rent Change Monitor",
+    "store": "https://apify.com/benthepythondev/padmapper-rental-scraper",
+    "build": "https://api.apify.com/v2/actors/a6LdWk0bqph94Ttq5/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/a6LdWk0bqph94Ttq5/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "subito-scraper",
+    "id": "GcGjxVfJvjYcjv8D0",
+    "name": "Subito Scraper - Italian Classifieds Data",
+    "store": "https://apify.com/benthepythondev/subito-scraper",
+    "build": "https://api.apify.com/v2/actors/GcGjxVfJvjYcjv8D0/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/GcGjxVfJvjYcjv8D0/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "greenhouse-jobs-scraper",
+    "id": "HN8pSRqEKoUIcWVcS",
+    "name": "\ud83d\udcbc Greenhouse Jobs Scraper - Tech Hiring Data",
+    "store": "https://apify.com/benthepythondev/greenhouse-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/HN8pSRqEKoUIcWVcS/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/HN8pSRqEKoUIcWVcS/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "subreddit-posts-scraper",
+    "id": "G72y5thlMADvPLLph",
+    "name": "Subreddit Posts Scraper - Past 1,000 Posts, Dates, No Login",
+    "store": "https://apify.com/benthepythondev/subreddit-posts-scraper",
+    "build": "https://api.apify.com/v2/actors/G72y5thlMADvPLLph/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/G72y5thlMADvPLLph/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "upwork-jobs-scraper",
+    "id": "xa6Mta2IWpH8pwMEi",
+    "name": "Upwork Jobs Scraper - Job Alerts & Client Details, No Login",
+    "store": "https://apify.com/benthepythondev/upwork-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/xa6Mta2IWpH8pwMEi/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/xa6Mta2IWpH8pwMEi/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "hotpads-rental-scraper",
+    "id": "yYUkljBV3uocifKJ6",
+    "name": "Hotpads Scraper - Apartments & Rentals with Filters",
+    "store": "https://apify.com/benthepythondev/hotpads-rental-scraper",
+    "build": "https://api.apify.com/v2/actors/yYUkljBV3uocifKJ6/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/yYUkljBV3uocifKJ6/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "kleinanzeigen-jobs-scraper",
+    "id": "171kI4RBHtaDNb4xI",
+    "name": "Kleinanzeigen Jobs Scraper - German Local Job Ads",
+    "store": "https://apify.com/benthepythondev/kleinanzeigen-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/171kI4RBHtaDNb4xI/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/171kI4RBHtaDNb4xI/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "zillow-detail-scraper",
+    "id": "9UCKYdQqbOMrKplw4",
+    "name": "Zillow Detail Scraper: Property Details by URL, ZPID, Address",
+    "store": "https://apify.com/benthepythondev/zillow-detail-scraper",
+    "build": "https://api.apify.com/v2/actors/9UCKYdQqbOMrKplw4/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/9UCKYdQqbOMrKplw4/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "businessesforsale-scraper",
+    "id": "OCOzR6J84Cfttod4i",
+    "name": "BusinessesForSale Scraper - Acquisition Listings",
+    "store": "https://apify.com/benthepythondev/businessesforsale-scraper",
+    "build": "https://api.apify.com/v2/actors/OCOzR6J84Cfttod4i/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/OCOzR6J84Cfttod4i/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "google-play-reviews-scraper",
+    "id": "JSz0usCJ3FaYivbOP",
+    "name": "Google Play Store Reviews Scraper API - Brand Monitoring",
+    "store": "https://apify.com/benthepythondev/google-play-reviews-scraper",
+    "build": "https://api.apify.com/v2/actors/JSz0usCJ3FaYivbOP/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/JSz0usCJ3FaYivbOP/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "rentcafe-apartments-scraper",
+    "id": "fSCyRYQrNERmwTY4P",
+    "name": "RentCafe Apartments Scraper - Floor Plans, Rents & Specials",
+    "store": "https://apify.com/benthepythondev/rentcafe-apartments-scraper",
+    "build": "https://api.apify.com/v2/actors/fSCyRYQrNERmwTY4P/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/fSCyRYQrNERmwTY4P/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "google-images-scraper",
+    "id": "fDXRcceyccOysAMnX",
+    "name": "Google Images Scraper - Image Search Results",
+    "store": "https://apify.com/benthepythondev/google-images-scraper",
+    "build": "https://api.apify.com/v2/actors/fDXRcceyccOysAMnX/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/fDXRcceyccOysAMnX/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "sourceforge-software-scraper",
+    "id": "s333D4eg9Am42nQCF",
+    "name": "SourceForge Software Scraper - B2B Software Data",
+    "store": "https://apify.com/benthepythondev/sourceforge-software-scraper",
+    "build": "https://api.apify.com/v2/actors/s333D4eg9Am42nQCF/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/s333D4eg9Am42nQCF/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tiktok-ad-library-scraper",
+    "id": "cjg9iJtKYQMof0w9J",
+    "name": "TikTok Ads Scraper \u2014 TikTok Ad Library, Videos & Targeting",
+    "store": "https://apify.com/benthepythondev/tiktok-ad-library-scraper",
+    "build": "https://api.apify.com/v2/actors/cjg9iJtKYQMof0w9J/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/cjg9iJtKYQMof0w9J/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tiktok-profile-videos-scraper",
+    "id": "XjdTdhNmPhRDWfT8W",
+    "name": "TikTok Profile & User Videos Scraper - All Videos, No Login",
+    "store": "https://apify.com/benthepythondev/tiktok-profile-videos-scraper",
+    "build": "https://api.apify.com/v2/actors/XjdTdhNmPhRDWfT8W/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/XjdTdhNmPhRDWfT8W/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-profile-scraper",
+    "id": "nMMoqJRxMzTg5dxTi",
+    "name": "Instagram Profile Scraper - Bio Links, Follower Count, No Login",
+    "store": "https://apify.com/benthepythondev/instagram-profile-scraper",
+    "build": "https://api.apify.com/v2/actors/nMMoqJRxMzTg5dxTi/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/nMMoqJRxMzTg5dxTi/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "gleif-lei-scraper",
+    "id": "uHtPBgVyWpS0vm2M7",
+    "name": "GLEIF Company & LEI Scraper",
+    "store": "https://apify.com/benthepythondev/gleif-lei-scraper",
+    "build": "https://api.apify.com/v2/actors/uHtPBgVyWpS0vm2M7/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/uHtPBgVyWpS0vm2M7/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "reclame-aqui-complaints-scraper",
+    "id": "4ENbc61ZHrph2UbQl",
+    "name": "Reclame Aqui Scraper - Complaints & Reputation, No Login",
+    "store": "https://apify.com/benthepythondev/reclame-aqui-complaints-scraper",
+    "build": "https://api.apify.com/v2/actors/4ENbc61ZHrph2UbQl/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/4ENbc61ZHrph2UbQl/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "kleinanzeigen-autos-scraper",
+    "id": "E1LlqPPbBHSu3gb9f",
+    "name": "Kleinanzeigen Autos Scraper - German Used Cars",
+    "store": "https://apify.com/benthepythondev/kleinanzeigen-autos-scraper",
+    "build": "https://api.apify.com/v2/actors/E1LlqPPbBHSu3gb9f/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/E1LlqPPbBHSu3gb9f/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "schema-markup-extractor",
+    "id": "dNC58MLVI3NTglH1A",
+    "name": "Schema Markup Extractor - JSON-LD SEO Data",
+    "store": "https://apify.com/benthepythondev/schema-markup-extractor",
+    "build": "https://api.apify.com/v2/actors/dNC58MLVI3NTglH1A/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/dNC58MLVI3NTglH1A/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "trustmrr-startups-scraper",
+    "id": "s9IMRwxou02xHjBcw",
+    "name": "TrustMRR Startups Scraper - Revenue & Sale Data",
+    "store": "https://apify.com/benthepythondev/trustmrr-startups-scraper",
+    "build": "https://api.apify.com/v2/actors/s9IMRwxou02xHjBcw/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/s9IMRwxou02xHjBcw/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "doinggoodleeds-jobs-scraper",
+    "id": "BKQ9Bj4UjbSXDUoj1",
+    "name": "Doing Good Leeds Jobs Scraper - Charity Vacancies",
+    "store": "https://apify.com/benthepythondev/doinggoodleeds-jobs-scraper",
+    "build": "https://api.apify.com/v2/actors/BKQ9Bj4UjbSXDUoj1/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/BKQ9Bj4UjbSXDUoj1/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "reddit-comments-scraper",
+    "id": "NGKa5Vn4HCzDNzOxy",
+    "name": "Reddit Comments Scraper - Threads & Replies to CSV, No Login",
+    "store": "https://apify.com/benthepythondev/reddit-comments-scraper",
+    "build": "https://api.apify.com/v2/actors/NGKa5Vn4HCzDNzOxy/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/NGKa5Vn4HCzDNzOxy/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-comments-scraper",
+    "id": "RLUt7M6bkF7GYXS1P",
+    "name": "Instagram Comments Scraper - Posts & Reels, No Login",
+    "store": "https://apify.com/benthepythondev/instagram-comments-scraper",
+    "build": "https://api.apify.com/v2/actors/RLUt7M6bkF7GYXS1P/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/RLUt7M6bkF7GYXS1P/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "crypto-intelligence",
+    "id": "kCcQgR5ubWxmiqwbG",
+    "name": "\ud83e\ude99 Crypto Intelligence - CoinGecko Market Data",
+    "store": "https://apify.com/benthepythondev/crypto-intelligence",
+    "build": "https://api.apify.com/v2/actors/kCcQgR5ubWxmiqwbG/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/kCcQgR5ubWxmiqwbG/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "empireflippers-scraper",
+    "id": "2UZ6u1ob2KgQR4duK",
+    "name": "Empire Flippers Scraper - Businesses for Sale",
+    "store": "https://apify.com/benthepythondev/empireflippers-scraper",
+    "build": "https://api.apify.com/v2/actors/2UZ6u1ob2KgQR4duK/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/2UZ6u1ob2KgQR4duK/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "asos-scraper",
+    "id": "80NcSAKxfN1YYenht",
+    "name": "ASOS Scraper - Products, Prices, Sizes & Stock, No Login",
+    "store": "https://apify.com/benthepythondev/asos-scraper",
+    "build": "https://api.apify.com/v2/actors/80NcSAKxfN1YYenht/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/80NcSAKxfN1YYenht/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "smart-email-finder-verifier",
+    "id": "7dAAHt5qShheCXczz",
+    "name": "\ud83d\udce7 Smart Email Finder & Verifier - SMTP Validated",
+    "store": "https://apify.com/benthepythondev/smart-email-finder-verifier",
+    "build": "https://api.apify.com/v2/actors/7dAAHt5qShheCXczz/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/7dAAHt5qShheCXczz/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "amazon-search-scraper",
+    "id": "yfEU3cTj5yTevjG4P",
+    "name": "Amazon Search Scraper - Results by Keyword, No Login",
+    "store": "https://apify.com/benthepythondev/amazon-search-scraper",
+    "build": "https://api.apify.com/v2/actors/yfEU3cTj5yTevjG4P/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/yfEU3cTj5yTevjG4P/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "linkedin-company-scraper",
+    "id": "8Hdu2c2C2Ins46uct",
+    "name": "LinkedIn Company Scraper - Profiles, Websites, Size, No Login",
+    "store": "https://apify.com/benthepythondev/linkedin-company-scraper",
+    "build": "https://api.apify.com/v2/actors/8Hdu2c2C2Ins46uct/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/8Hdu2c2C2Ins46uct/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "datacite-dois-scraper",
+    "id": "z6JPRiEbXoQWoqACr",
+    "name": "DataCite DOI Scraper",
+    "store": "https://apify.com/benthepythondev/datacite-dois-scraper",
+    "build": "https://api.apify.com/v2/actors/z6JPRiEbXoQWoqACr/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/z6JPRiEbXoQWoqACr/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "reddit-search-scraper",
+    "id": "WkcLwN0xcn1CtaI7D",
+    "name": "Reddit Search Scraper - Keyword Posts, Date Range, No Login",
+    "store": "https://apify.com/benthepythondev/reddit-search-scraper",
+    "build": "https://api.apify.com/v2/actors/WkcLwN0xcn1CtaI7D/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/WkcLwN0xcn1CtaI7D/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "doaj-journals-scraper",
+    "id": "JIpSH0BfJfqLoTEu8",
+    "name": "DOAJ Articles Scraper - Open Access Research Data",
+    "store": "https://apify.com/benthepythondev/doaj-journals-scraper",
+    "build": "https://api.apify.com/v2/actors/JIpSH0BfJfqLoTEu8/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/JIpSH0BfJfqLoTEu8/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "packagist-packages-scraper",
+    "id": "whaJoLmSYwRapFLq4",
+    "name": "Packagist Packages Scraper - PHP Composer Metadata",
+    "store": "https://apify.com/benthepythondev/packagist-packages-scraper",
+    "build": "https://api.apify.com/v2/actors/whaJoLmSYwRapFLq4/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/whaJoLmSYwRapFLq4/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "packagist-scraper",
+    "id": "uZzKRiiPh5wTklOHX",
+    "name": "Packagist Scraper - PHP Package Metadata",
+    "store": "https://apify.com/benthepythondev/packagist-scraper",
+    "build": "https://api.apify.com/v2/actors/uZzKRiiPh5wTklOHX/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/uZzKRiiPh5wTklOHX/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "pinterest-keyword-suggestions-scraper",
+    "id": "Rd6LVyIN4jayxqwuR",
+    "name": "Pinterest Keyword Suggestions Scraper",
+    "store": "https://apify.com/benthepythondev/pinterest-keyword-suggestions-scraper",
+    "build": "https://api.apify.com/v2/actors/Rd6LVyIN4jayxqwuR/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/Rd6LVyIN4jayxqwuR/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "google-trends-rss-scraper",
+    "id": "KKx7KMyxYw77LUEYg",
+    "name": "Google Trends Scraper: Interest, Regions, Trending, No Login",
+    "store": "https://apify.com/benthepythondev/google-trends-rss-scraper",
+    "build": "https://api.apify.com/v2/actors/KKx7KMyxYw77LUEYg/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/KKx7KMyxYw77LUEYg/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-posts-scraper",
+    "id": "RnjBkfhUrNrDD8Ig5",
+    "name": "Instagram Posts Scraper - Captions, Likes, Media, No Login",
+    "store": "https://apify.com/benthepythondev/instagram-posts-scraper",
+    "build": "https://api.apify.com/v2/actors/RnjBkfhUrNrDD8Ig5/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/RnjBkfhUrNrDD8Ig5/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "stubhub-scraper",
+    "id": "m1y5r3vTuVeoUf2nJ",
+    "name": "StubHub Event & Ticket Scraper",
+    "store": "https://apify.com/benthepythondev/stubhub-scraper",
+    "build": "https://api.apify.com/v2/actors/m1y5r3vTuVeoUf2nJ/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/m1y5r3vTuVeoUf2nJ/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "cran-packages-scraper",
+    "id": "4Ruyrynh6JGH5kqmX",
+    "name": "CRAN Packages Scraper - R Package Metadata",
+    "store": "https://apify.com/benthepythondev/cran-packages-scraper",
+    "build": "https://api.apify.com/v2/actors/4Ruyrynh6JGH5kqmX/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/4Ruyrynh6JGH5kqmX/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "huggingface-datasets-scraper",
+    "id": "ye5rjfA8Wk3KYkFz9",
+    "name": "Hugging Face Datasets Scraper - AI Dataset Metadata",
+    "store": "https://apify.com/benthepythondev/huggingface-datasets-scraper",
+    "build": "https://api.apify.com/v2/actors/ye5rjfA8Wk3KYkFz9/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/ye5rjfA8Wk3KYkFz9/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "newsletter-scraper",
+    "id": "dMzfivEaaPSyvCoGD",
+    "name": "\ud83d\udcf0 Newsletter Scraper - Substack Archives, LLM-Ready",
+    "store": "https://apify.com/benthepythondev/newsletter-scraper",
+    "build": "https://api.apify.com/v2/actors/dMzfivEaaPSyvCoGD/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/dMzfivEaaPSyvCoGD/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "flippa-scraper",
+    "id": "hPmGdcOs2y5zxcCxq",
+    "name": "Flippa Scraper - Online Business Listings",
+    "store": "https://apify.com/benthepythondev/flippa-scraper",
+    "build": "https://api.apify.com/v2/actors/hPmGdcOs2y5zxcCxq/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/hPmGdcOs2y5zxcCxq/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "instagram-intelligence-scraper",
+    "id": "eqxlEF0GnY0jkeliz",
+    "name": "Instagram Scraper - Profiles, Posts & Reels",
+    "store": "https://apify.com/benthepythondev/instagram-intelligence-scraper",
+    "build": "https://api.apify.com/v2/actors/eqxlEF0GnY0jkeliz/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/eqxlEF0GnY0jkeliz/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "douban-scraper",
+    "id": "vmeiI2pfeAYDC0EOZ",
+    "name": "Douban Scraper - Movie, TV, Book Reviews & Comments, No Login",
+    "store": "https://apify.com/benthepythondev/douban-scraper",
+    "build": "https://api.apify.com/v2/actors/vmeiI2pfeAYDC0EOZ/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/vmeiI2pfeAYDC0EOZ/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "tiktok-creative-center-scraper",
+    "id": "4aj7wJBMRwyyqwzgA",
+    "name": "TikTok Creative Center Scraper - Top Ads & Trends, No Login",
+    "store": "https://apify.com/benthepythondev/tiktok-creative-center-scraper",
+    "build": "https://api.apify.com/v2/actors/4aj7wJBMRwyyqwzgA/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/4aj7wJBMRwyyqwzgA/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "x-profile-scraper",
+    "id": "Z7jiWaD37l9zmwwx8",
+    "name": "X (Twitter) Profile Scraper - No Login, With Latest Posts",
+    "store": "https://apify.com/benthepythondev/x-profile-scraper",
+    "build": "https://api.apify.com/v2/actors/Z7jiWaD37l9zmwwx8/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/Z7jiWaD37l9zmwwx8/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "snapchat-spotlight-scraper",
+    "id": "xeDfPzuaweYfNCsuU",
+    "name": "Snapchat Spotlight Scraper - Creator Videos and Metrics",
+    "store": "https://apify.com/benthepythondev/snapchat-spotlight-scraper",
+    "build": "https://api.apify.com/v2/actors/xeDfPzuaweYfNCsuU/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/xeDfPzuaweYfNCsuU/runs?amount=1&currency=usd"
+  },
+  {
+    "actor": "webpage-text-extractor",
+    "id": "Cp2uurp3icCRoTsJm",
+    "name": "Webpage Text Extractor",
+    "store": "https://apify.com/benthepythondev/webpage-text-extractor",
+    "build": "https://api.apify.com/v2/actors/Cp2uurp3icCRoTsJm/builds/default",
+    "post": "https://agi.apify.com/api-proxy/actors/Cp2uurp3icCRoTsJm/runs?amount=1&currency=usd"
+  }
+]
