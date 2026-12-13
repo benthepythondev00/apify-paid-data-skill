@@ -1,0 +1,82 @@
+[
+  {
+    "actor": "7timer-astro-scraper",
+    "id": "yiGSgVJLO8z2Ahjdy",
+    "name": "7timer Astro Scraper",
+    "store": "https://apify.com/benthepythondev/7timer-astro-scraper",
+    "build": "https://api.apify.com/v2/actors/yiGSgVJLO8z2Ahjdy/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "7timer-civil-api-scraper",
+    "id": "JVCJWfAYnEl7tpgub",
+    "name": "7timer Civil API Scraper",
+    "store": "https://apify.com/benthepythondev/7timer-civil-api-scraper",
+    "build": "https://api.apify.com/v2/actors/JVCJWfAYnEl7tpgub/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "7timer-civil-scraper",
+    "id": "FKHUe3QFgiPS5TiSc",
+    "name": "7Timer Weather Forecast API: Worldwide by Coordinates",
+    "store": "https://apify.com/benthepythondev/7timer-civil-scraper",
+    "build": "https://api.apify.com/v2/actors/FKHUe3QFgiPS5TiSc/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "amazon-product-scraper",
+    "id": "PNtJO0RoSiZ1perZL",
+    "name": "🛒 Amazon Product Scraper - Prices, Ratings & Reviews",
+    "store": "https://apify.com/benthepythondev/amazon-product-scraper",
+    "build": "https://api.apify.com/v2/actors/PNtJO0RoSiZ1perZL/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "edinburgh-open-data-scraper",
+    "id": "A7AcdnPEEIyNuelDL",
+    "name": "Edinburgh Open Data Scraper",
+    "store": "https://apify.com/benthepythondev/edinburgh-open-data-scraper",
+    "build": "https://api.apify.com/v2/actors/A7AcdnPEEIyNuelDL/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "glassdoor-scraper",
+    "id": "ut22MwDqDvUEBEqTH",
+    "name": "Glassdoor Scraper - Company Reviews & Ratings",
+    "store": "https://apify.com/benthepythondev/glassdoor-scraper",
+    "build": "https://api.apify.com/v2/actors/ut22MwDqDvUEBEqTH/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "kansas-city-open-data-scraper",
+    "id": "dcblr8MdcsJgegpEU",
+    "name": "Kansas City Open Data Scraper",
+    "store": "https://apify.com/benthepythondev/kansas-city-open-data-scraper",
+    "build": "https://api.apify.com/v2/actors/dcblr8MdcsJgegpEU/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "leeds-open-data-scraper",
+    "id": "qIUMvqQXDkVfdoeAR",
+    "name": "Leeds Open Data Scraper",
+    "store": "https://apify.com/benthepythondev/leeds-open-data-scraper",
+    "build": "https://api.apify.com/v2/actors/qIUMvqQXDkVfdoeAR/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "perth-open-data-scraper",
+    "id": "DPwaFCny6LcX1bI0K",
+    "name": "Perth Open Data Scraper",
+    "store": "https://apify.com/benthepythondev/perth-open-data-scraper",
+    "build": "https://api.apify.com/v2/actors/DPwaFCny6LcX1bI0K/builds/default",
+    "pricingModel": "FREE"
+  },
+  {
+    "actor": "worms-marine-species-scraper",
+    "id": "Q9msprqLiUtUdiDvg",
+    "name": "WoRMS Marine Species Scraper — Taxonomy & AphiaID",
+    "store": "https://apify.com/benthepythondev/worms-marine-species-scraper",
+    "build": "https://api.apify.com/v2/actors/Q9msprqLiUtUdiDvg/builds/default",
+    "pricingModel": "FREE"
+  }
+]
